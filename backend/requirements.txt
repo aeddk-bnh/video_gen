@@ -1,0 +1,50 @@
+# Backend Dependencies for YouTube-to-AI Video Generation System
+# Updated for modern Python environments (Jan 2026)
+
+# Core Web Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Task Queue
+celery
+redis
+
+# YouTube & Media Processing
+yt-dlp
+ffmpeg-python
+
+# AI & ML Libraries
+openai
+anthropic
+google-generativeai
+
+# Speech-to-Text
+# openai-whisper
+faster-whisper
+
+# Text-to-Speech
+elevenlabs
+edge-tts
+
+# Utilities
+requests
+python-multipart
+aiofiles
+httpx
+python-dotenv
+validators
+python-slugify
+structlog
+python-json-logger
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+
+# Code Quality
+black
+ruff
+mypy
